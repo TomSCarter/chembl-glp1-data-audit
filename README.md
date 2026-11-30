@@ -72,3 +72,7 @@ pip install -r requirements.txt
 **Data:** place the raw ChEMBL export (`chembl_glp1.csv`) in `data/raw/`. This is not included in the repository (see `.gitignore`) — re-export from the ChEMBL link above if needed. Note the raw export is not pre-filtered; the notebook performs all filtering from the full, unfiltered pull.
 
 **Run:** open `notebooks/Full_5_step_GLP1_EDA.ipynb` and run top to bottom.
+
+## How this was built
+
+I used Claude as a tutor and reviewer. It explained ChEMBL's data fields and assay types, pointed me to the assay fields that revealed the agonist/inverse-agonist split, helped me frame the interpretation of the potency results, suggested the structure of the final notebook, wrote generic example code for the schema checks, which I adapted, and drafted the first version of this README, which I then edited. I ran every analysis and made the filtering and exclusion decisions. I also pushed back on some of its suggestions: Claude suggested that values falling on the assay's fixed dilution steps were suspect, when only values at the top of the concentration range are likely to be ceiling values rather than true measurements.

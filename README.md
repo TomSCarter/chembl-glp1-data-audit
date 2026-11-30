@@ -81,7 +81,7 @@ EBI-ChEMBL database, target CHEMBL1784
 ## Project Structure
 
 ```
-chembl-glp1-eda/
+chembl-glp1-data-audit/
 ├── .gitignore
 ├── LICENSE
 ├── README.md
